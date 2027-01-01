@@ -1,5 +1,5 @@
-import { dailyMeditationUk } from "./daily-uk.js?v=20261231d";
-import { dailyMeditationRu } from "./daily-ru.js?v=20261231d";
+import { dailyMeditationUk } from "./daily-uk.js?v=20270101d";
+import { dailyMeditationRu } from "./daily-ru.js?v=20270101d";
 
 export const dailyMeditations = {
   uk: dailyMeditationUk,
